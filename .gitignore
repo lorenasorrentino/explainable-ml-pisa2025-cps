@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific ---
+
+# PISA data files, wherever they are
+*.sav
+
+# Data folders inside the repository (not uploaded)
+data/raw/
+data/processed/
+
+# VS Code settings
+.vscode/
