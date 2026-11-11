@@ -1,0 +1,39 @@
+Variable,Level,Group
+ESCS,Student,Socio-economic status
+MALE,Student,Gender
+IMMIG,Student,Immigrant background
+TESTLANG_HOME,Student,Test language at home
+GRADE,Student,Grade
+EXPECEDU,Student,Educational expectations
+ST326Q01JA,Student,Digital use: learning
+ST326Q02JA,Student,Digital use: learning
+ST326Q03JA,Student,Digital use: learning
+ST326Q04JA,Student,Digital use: leisure
+ST326Q05JA,Student,Digital use: leisure
+ST326Q06JA,Student,Digital use: leisure
+ST322Q01JA,Student,Digital habits: notifications
+ST322Q02JA,Student,Digital habits: notifications
+ST322Q06JA,Student,Digital habits: dependence
+ST322Q07JA,Student,Digital habits: dependence
+DISCLISCI,Student,Classroom climate
+AIUSESCH,Student,AI use for school work
+ENPROBS,Student,Dispositions
+GOALSET,Student,Dispositions
+SELFREG,Student,Dispositions
+EFFORT1,Student,Test effort
+SCH_MEAN_ESCS,School,School socio-economic composition
+SC001Q01TA,School,School context
+SCHSIZE_Q,School,School context
+STRATIO_Q,School,School context
+DIGPREP,School,School digital resources
+AVLRSOFT,School,School digital resources
+EDUSHORT,School,School resources
+EDULEAD,School,School leadership
+SC190Q01JA,School,Device policies
+SC190Q02JA,School,Phone ban
+SC190Q05JA,School,Device policies
+SC190Q07JA,School,Device policies
+SC190Q08JA,School,Device policies
+SC190Q09JA,School,Device policies
+SC190Q10JA,School,Device policies
+SC190Q11JA,School,Device policies
