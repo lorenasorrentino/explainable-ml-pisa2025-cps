@@ -1,0 +1,70 @@
+Variable,Level,Group,Type
+ESCS,Student,Socio-economic status,predictor
+MALE,Student,Gender,predictor
+TESTLANG_HOME,Student,Test language at home,predictor
+GRADE,Student,Grade,predictor
+EXPECEDU,Student,Educational expectations,predictor
+ST326Q01JA,Student,Digital use: learning,predictor
+ST326Q02JA,Student,Digital use: learning,predictor
+ST326Q03JA,Student,Digital use: learning,predictor
+ST326Q04JA,Student,Digital use: leisure,predictor
+ST326Q05JA,Student,Digital use: leisure,predictor
+ST326Q06JA,Student,Digital use: leisure,predictor
+DISCLISCI,Student,Classroom climate,predictor
+AIUSESCH,Student,AI use for school work,predictor
+ENPROBS,Student,Dispositions,predictor
+GOALSET,Student,Dispositions,predictor
+SELFREG,Student,Dispositions,predictor
+EFFORT1,Student,Test effort,predictor
+SCH_MEAN_ESCS,School,School socio-economic composition,predictor
+SC001Q01TA,School,School context,predictor
+SCHSIZE_Q,School,School context,predictor
+STRATIO_Q,School,School context,predictor
+DIGPREP,School,School digital resources,predictor
+AVLRSOFT,School,School digital resources,predictor
+EDUSHORT,School,School resources,predictor
+EDULEAD,School,School leadership,predictor
+IMMIG_2GEN,Student,Immigrant background,binary (one-hot)
+IMMIG_1GEN,Student,Immigrant background,binary (one-hot)
+ST322Q01JA,Student,Digital habits: notifications,predictor
+ST322Q02JA,Student,Digital habits: notifications,predictor
+ST322Q06JA,Student,Digital habits: dependence,predictor
+ST322Q07JA,Student,Digital habits: dependence,predictor
+NA_ST322Q01JA,Student,Digital habits: notifications,flag ('Not applicable')
+NA_ST322Q02JA,Student,Digital habits: notifications,flag ('Not applicable')
+NA_ST322Q06JA,Student,Digital habits: dependence,flag ('Not applicable')
+NA_ST322Q07JA,Student,Digital habits: dependence,flag ('Not applicable')
+SC190Q01JA,School,Device policies,predictor
+SC190Q02JA,School,Phone ban,predictor
+SC190Q05JA,School,Device policies,predictor
+SC190Q07JA,School,Device policies,predictor
+SC190Q08JA,School,Device policies,predictor
+SC190Q09JA,School,Device policies,predictor
+SC190Q10JA,School,Device policies,predictor
+SC190Q11JA,School,Device policies,predictor
+AIC_PC_PPS,System,System context,country-level
+EDU_EXP_TOT,System,System context,country-level
+BROADBAND_100MBPS,System,System context,country-level
+ICT_SPECIALISTS,System,System context,country-level
+MISS_ESCS,Student,Missing indicator,flag (missing)
+MISS_TESTLANG_HOME,Student,Missing indicator,flag (missing)
+MISS_EXPECEDU,Student,Missing indicator,flag (missing)
+MISS_ST326Q01JA,Student,Missing indicator,flag (missing)
+MISS_ST326Q04JA,Student,Missing indicator,flag (missing)
+MISS_DISCLISCI,Student,Missing indicator,flag (missing)
+MISS_AIUSESCH,Student,Missing indicator,flag (missing)
+MISS_ENPROBS,Student,Missing indicator,flag (missing)
+MISS_GOALSET,Student,Missing indicator,flag (missing)
+MISS_SELFREG,Student,Missing indicator,flag (missing)
+MISS_SC001Q01TA,School,Missing indicator,flag (missing)
+MISS_SCHSIZE_Q,School,Missing indicator,flag (missing)
+MISS_STRATIO_Q,School,Missing indicator,flag (missing)
+MISS_DIGPREP,School,Missing indicator,flag (missing)
+MISS_AVLRSOFT,School,Missing indicator,flag (missing)
+MISS_EDULEAD,School,Missing indicator,flag (missing)
+MISS_IMMIG_2GEN,Student,Missing indicator,flag (missing)
+MISS_ST322Q01JA,Student,Missing indicator,flag (missing)
+MISS_ST322Q02JA,Student,Missing indicator,flag (missing)
+MISS_ST322Q06JA,Student,Missing indicator,flag (missing)
+MISS_ST322Q07JA,Student,Missing indicator,flag (missing)
+MISS_SC190Q01JA,School,Missing indicator,flag (missing)
