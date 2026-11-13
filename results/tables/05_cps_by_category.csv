@@ -1,0 +1,28 @@
+Variable,Category,Students,Mean CPS
+MALE,Female / Other,29478.0,490.5
+MALE,Male,30028.0,502.5
+IMMIG_CAT,First generation,3237.0,476.6
+IMMIG_CAT,Native,48782.0,505.3
+IMMIG_CAT,Second generation,4118.0,483.3
+TESTLANG_HOME,No,7777.0,467.9
+TESTLANG_HOME,Yes,48147.0,502.5
+ST326Q01JA,None,9560.0,491.9
+ST326Q01JA,Up to 1 hour,19802.0,511.4
+ST326Q01JA,More than 1 hour and up to 2 hours,10444.0,504.7
+ST326Q01JA,More than 2 hour and up to 3 hours,4963.0,506.0
+ST326Q01JA,More than 3 hour and up to 4 hours,2852.0,508.3
+ST326Q01JA,More than 4 hour and up to 5 hours,1972.0,512.2
+ST326Q01JA,More than 5 hour and up to 6 hours,1630.0,509.1
+ST326Q01JA,More than 6 hour and up to 7 hours,1199.0,488.9
+ST326Q01JA,More than 7 hours,1750.0,490.3
+ST326Q04JA,None,18762.0,506.7
+ST326Q04JA,Up to 1 hour,17333.0,517.7
+ST326Q04JA,More than 1 hour and up to 2 hours,7658.0,512.1
+ST326Q04JA,More than 2 hour and up to 3 hours,3752.0,499.7
+ST326Q04JA,More than 3 hour and up to 4 hours,1912.0,486.3
+ST326Q04JA,More than 4 hour and up to 5 hours,1236.0,467.5
+ST326Q04JA,More than 5 hour and up to 6 hours,860.0,446.9
+ST326Q04JA,More than 6 hour and up to 7 hours,698.0,423.8
+ST326Q04JA,More than 7 hours,1432.0,462.7
+SC190Q02JA,No,27370.0,500.1
+SC190Q02JA,Yes,27346.0,490.4
