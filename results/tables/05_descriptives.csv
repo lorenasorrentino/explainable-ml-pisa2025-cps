@@ -26,10 +26,10 @@ EDUSHORT,School,School resources,Shortage of educational material (WLE),54395,8.
 EDULEAD,School,School leadership,Educational leadership (WLE),54505,8.4,-0.12,0.99,-4.5548,4.5621
 IMMIG_2GEN,Student,Immigrant background,,56137,5.7,0.07,0.25,0.0,1.0
 IMMIG_1GEN,Student,Immigrant background,,56137,5.7,0.05,0.23,0.0,1.0
-ST322Q01JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> during class,51330,13.7,3.46,1.66,1.0,5.0
-ST322Q02JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> when I go to sleep,51807,12.9,3.36,1.67,1.0,5.0
-ST322Q06JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel pressured to be online and answer messages when I am in class,50460,15.2,2.01,1.29,1.0,5.0
-ST322Q07JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel nervous/anxious when I don’t have my <digital device> near me,50497,15.1,2.1,1.35,1.0,5.0
+ST322Q01JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> during class,51330,9.2,3.46,1.66,1.0,5.0
+ST322Q02JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> when I go to sleep,51807,9.5,3.36,1.67,1.0,5.0
+ST322Q06JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel pressured to be online and answer messages when I am in class,50460,9.8,2.01,1.29,1.0,5.0
+ST322Q07JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel nervous/anxious when I don’t have my <digital device> near me,50497,10.2,2.1,1.35,1.0,5.0
 NA_ST322Q01JA,Student,Digital habits: notifications,,59510,0.0,0.05,0.21,0.0,1.0
 NA_ST322Q02JA,Student,Digital habits: notifications,,59510,0.0,0.04,0.18,0.0,1.0
 NA_ST322Q06JA,Student,Digital habits: dependence,,59510,0.0,0.05,0.23,0.0,1.0
