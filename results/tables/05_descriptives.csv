@@ -1,48 +1,46 @@
 Variable,Level,Group,Label,N valid,% missing,Mean (weighted),SD (weighted),Min,Max
-ESCS,Student,Socio-economic status,"Economic, Social and Cultural Status Index",56040,5.8,0.01,0.93,-5.71302446603681,4.459035390964184
-MALE,Student,Gender,Students' gender from sampling data (Male/Other),59506,0.0,0.5,0.5,0.0,1.0
-TESTLANG_HOME,Student,Test language at home,,55924,6.0,0.88,0.33,0.0,1.0
-GRADE,Student,Grade,Grade compared to modal grade in country,59447,0.1,-0.13,0.55,-3.0,2.0
-EXPECEDU,Student,Educational expectations,Highest expected educational level,52568,11.7,6.36,2.18,1.0,9.0
-ST326Q01JA,Student,Digital use: learning,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities at school",54172,9.0,3.08,2.03,1.0,9.0
-ST326Q02JA,Student,Digital use: learning,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities before and after school",53883,9.5,2.75,1.66,1.0,9.0
-ST326Q03JA,Student,Digital use: learning,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities on weekends",53773,9.6,2.88,1.85,1.0,9.0
-ST326Q04JA,Student,Digital use: leisure,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure at school",53643,9.9,2.56,1.88,1.0,9.0
-ST326Q05JA,Student,Digital use: leisure,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure before and after school",53560,10.0,4.02,2.3,1.0,9.0
-ST326Q06JA,Student,Digital use: leisure,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure on weekends",53556,10.0,5.2,2.66,1.0,9.0
-DISCLISCI,Student,Classroom climate,Disciplinary climate in school science (WLE),56507,5.0,0.11,1.04,-2.619400240534061,1.987038822143959
-AIUSESCH,Student,AI use for school work,Students' AI use at school (WLE),54243,8.9,0.01,0.99,-1.5821251886895835,2.341831580102804
-ENPROBS,Student,Dispositions,Enjoyment of problem-solving (WLE),52176,12.3,-0.03,0.98,-2.455804467279313,2.469362539770344
-GOALSET,Student,Dispositions,Goal setting (WLE),51334,13.7,0.01,0.98,-2.180329526657549,2.4302086207458724
-SELFREG,Student,Dispositions,Self-regulation (WLE),51589,13.3,-0.08,0.97,-2.828938764880322,2.212224705471559
-EFFORT1,Student,Test effort,How much effort did you put into this test? (after cognitive assessment),58033,2.5,6.92,2.02,1.0,10.0
-SCH_MEAN_ESCS,School,School socio-economic composition,,59481,0.0,-0.0,0.51,-2.879719087827199,1.3748407909305231
-SC001Q01TA,School,School context,Which of the following definitions best describes the community in which your school is located?,53855,9.5,3.05,1.06,1.0,6.0
-SCHSIZE_Q,School,School context,School size,54259,8.8,2.94,0.94,1.0,4.0
-STRATIO_Q,School,School context,Student-teacher ratio,52471,11.8,2.46,0.87,1.0,4.0
-DIGPREP,School,School digital resources,Preparedness for digital learning (WLE),54457,8.5,-0.02,0.9,-3.4403,2.9483
-AVLRSOFT,School,School digital resources,Availability of learning software (WLE),52144,12.4,0.05,0.85,-3.893416839752257,2.589132669225593
-EDUSHORT,School,School resources,Shortage of educational material (WLE),54395,8.6,-0.09,1.04,-1.421,2.9592
-EDULEAD,School,School leadership,Educational leadership (WLE),54505,8.4,-0.12,0.99,-4.5548,4.5621
-IMMIG_2GEN,Student,Immigrant background,,56137,5.7,0.07,0.25,0.0,1.0
-IMMIG_1GEN,Student,Immigrant background,,56137,5.7,0.05,0.23,0.0,1.0
-ST322Q01JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> during class,51330,9.2,3.46,1.66,1.0,5.0
-ST322Q02JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> when I go to sleep,51807,9.5,3.36,1.67,1.0,5.0
-ST322Q06JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel pressured to be online and answer messages when I am in class,50460,9.8,2.01,1.29,1.0,5.0
-ST322Q07JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel nervous/anxious when I don’t have my <digital device> near me,50497,10.2,2.1,1.35,1.0,5.0
-NA_ST322Q01JA,Student,Digital habits: notifications,,59510,0.0,0.05,0.21,0.0,1.0
-NA_ST322Q02JA,Student,Digital habits: notifications,,59510,0.0,0.04,0.18,0.0,1.0
-NA_ST322Q06JA,Student,Digital habits: dependence,,59510,0.0,0.05,0.23,0.0,1.0
-NA_ST322Q07JA,Student,Digital habits: dependence,,59510,0.0,0.05,0.22,0.0,1.0
-SC190Q01JA,School,Device policies,Do the following statements apply to your school? - The school has a written statement about the general use of digital devices on the school premises.,54722,8.0,0.83,0.37,0.0,1.0
-SC190Q02JA,School,Phone ban,Do the following statements apply to your school? - The use of <cell phones> is not allowed on the school premises.,54716,8.1,0.46,0.5,0.0,1.0
-SC190Q05JA,School,Device policies,Do the following statements apply to your school? - The school has formal guidelines for the use of digital devices for teaching and learning in specific subjects.,54689,8.1,0.66,0.47,0.0,1.0
-SC190Q07JA,School,Device policies,Do the following statements apply to your school? - Teachers establish rules in collaboration with students about their use of <digital resources> at school or in class.,54733,8.0,0.71,0.45,0.0,1.0
-SC190Q08JA,School,Device policies,Do the following statements apply to your school? - The school has a specific programme to prepare students for responsible internet behaviour.,54573,8.3,0.59,0.49,0.0,1.0
-SC190Q09JA,School,Device policies,Do the following statements apply to your school? - The school has a specific policy about using social networks (e.g. <Facebook®>) in teaching and learning.,54587,8.3,0.46,0.5,0.0,1.0
-SC190Q10JA,School,Device policies,Do the following statements apply to your school? - The school has a specific programme to promote collaboration on the use of digital devices among teachers.,54361,8.7,0.46,0.5,0.0,1.0
-SC190Q11JA,School,Device policies,"Do the following statements apply to your school? - The school has a scheduled time for teachers to meet to share, evaluate or develop instructional materials and approaches that employ digital devices.",54455,8.5,0.52,0.5,0.0,1.0
-AIC_PC_PPS,System,System context,,59510,0.0,92.08,15.05,72.0,120.0
-EDU_EXP_TOT,System,System context,,59510,0.0,10.93,1.75,8.0,14.4
-BROADBAND_100MBPS,System,System context,,59510,0.0,88.17,9.5,60.7,98.7
-ICT_SPECIALISTS,System,System context,,59510,0.0,5.21,1.38,2.5,8.6
+ESCS,Student,Socio-economic status,"Economic, Social and Cultural Status Index",56109,5.9,0.01,0.93,-5.71302446603681,4.459035390964184
+MALE,Student,Gender,Students' gender from sampling data (Male/Other),59595,0.0,0.5,0.5,0.0,1.0
+TESTLANG_HOME,Student,Test language at home,,55995,6.0,0.88,0.33,0.0,1.0
+GRADE,Student,Grade,Grade compared to modal grade in country,59535,0.1,-0.13,0.55,-3.0,2.0
+EXPECEDU,Student,Educational expectations,Highest expected educational level,52592,11.8,6.36,2.18,1.0,9.0
+ST326Q01JA,Student,Digital use: learning,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities at school",54220,9.0,3.08,2.03,1.0,9.0
+ST326Q02JA,Student,Digital use: learning,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities before and after school",53926,9.5,2.75,1.66,1.0,9.0
+ST326Q03JA,Student,Digital use: learning,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities on weekends",53815,9.7,2.88,1.85,1.0,9.0
+ST326Q04JA,Student,Digital use: leisure,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure at school",53683,9.9,2.56,1.88,1.0,9.0
+ST326Q05JA,Student,Digital use: leisure,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure before and after school",53600,10.1,4.02,2.3,1.0,9.0
+ST326Q06JA,Student,Digital use: leisure,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure on weekends",53597,10.1,5.2,2.66,1.0,9.0
+DISCLISCI,Student,Classroom climate,Disciplinary climate in school science (WLE),56573,5.1,0.11,1.04,-2.619400240534061,1.987038822143959
+AIUSESCH,Student,AI use for school work,Students' AI use at school (WLE),54279,8.9,0.01,0.99,-1.5821251886895835,2.341831580102804
+ENPROBS,Student,Dispositions,Enjoyment of problem-solving (WLE),52196,12.4,-0.03,0.98,-2.455804467279313,2.469362539770344
+GOALSET,Student,Dispositions,Goal setting (WLE),51350,13.8,0.01,0.98,-2.180329526657549,2.4302086207458724
+SELFREG,Student,Dispositions,Self-regulation (WLE),51609,13.4,-0.08,0.97,-2.828938764880322,2.212224705471559
+SC001Q01TA,School,School context,Which of the following definitions best describes the community in which your school is located?,53877,9.6,3.05,1.06,1.0,6.0
+SCHSIZE_Q,School,School context,School size,54266,8.9,2.94,0.94,1.0,4.0
+STRATIO_Q,School,School context,Student-teacher ratio,52477,11.9,2.46,0.87,1.0,4.0
+DIGPREP,School,School digital resources,Preparedness for digital learning (WLE),54469,8.6,-0.02,0.9,-3.4403,2.9483
+AVLRSOFT,School,School digital resources,Availability of learning software (WLE),52150,12.5,0.05,0.85,-3.893416839752257,2.589132669225593
+EDUSHORT,School,School resources,Shortage of educational material (WLE),54408,8.7,-0.09,1.04,-1.421,2.9592
+EDULEAD,School,School leadership,Educational leadership (WLE),54515,8.5,-0.12,0.98,-4.5548,4.5621
+IMMIG_2GEN,Student,Immigrant background,,56211,5.7,0.07,0.25,0.0,1.0
+IMMIG_1GEN,Student,Immigrant background,,56211,5.7,0.05,0.23,0.0,1.0
+ST322Q01JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> during class,51352,9.3,3.46,1.66,1.0,5.0
+ST322Q02JA,Student,Digital habits: notifications,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> when I go to sleep,51827,9.6,3.36,1.67,1.0,5.0
+ST322Q06JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel pressured to be online and answer messages when I am in class,50479,9.9,2.01,1.29,1.0,5.0
+ST322Q07JA,Student,Digital habits: dependence,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel nervous/anxious when I don’t have my <digital device> near me,50513,10.3,2.1,1.35,1.0,5.0
+NA_ST322Q01JA,Student,Digital habits: notifications,,59599,0.0,0.05,0.21,0.0,1.0
+NA_ST322Q02JA,Student,Digital habits: notifications,,59599,0.0,0.04,0.19,0.0,1.0
+NA_ST322Q06JA,Student,Digital habits: dependence,,59599,0.0,0.05,0.23,0.0,1.0
+NA_ST322Q07JA,Student,Digital habits: dependence,,59599,0.0,0.05,0.22,0.0,1.0
+SC190Q01JA,School,Device policies,Do the following statements apply to your school? - The school has a written statement about the general use of digital devices on the school premises.,54733,8.2,0.83,0.37,0.0,1.0
+SC190Q02JA,School,Phone ban,Do the following statements apply to your school? - The use of <cell phones> is not allowed on the school premises.,54727,8.2,0.46,0.5,0.0,1.0
+SC190Q05JA,School,Device policies,Do the following statements apply to your school? - The school has formal guidelines for the use of digital devices for teaching and learning in specific subjects.,54700,8.2,0.66,0.47,0.0,1.0
+SC190Q07JA,School,Device policies,Do the following statements apply to your school? - Teachers establish rules in collaboration with students about their use of <digital resources> at school or in class.,54745,8.1,0.71,0.45,0.0,1.0
+SC190Q08JA,School,Device policies,Do the following statements apply to your school? - The school has a specific programme to prepare students for responsible internet behaviour.,54585,8.4,0.59,0.49,0.0,1.0
+SC190Q09JA,School,Device policies,Do the following statements apply to your school? - The school has a specific policy about using social networks (e.g. <Facebook®>) in teaching and learning.,54598,8.4,0.46,0.5,0.0,1.0
+SC190Q10JA,School,Device policies,Do the following statements apply to your school? - The school has a specific programme to promote collaboration on the use of digital devices among teachers.,54371,8.8,0.46,0.5,0.0,1.0
+SC190Q11JA,School,Device policies,"Do the following statements apply to your school? - The school has a scheduled time for teachers to meet to share, evaluate or develop instructional materials and approaches that employ digital devices.",54466,8.6,0.52,0.5,0.0,1.0
+AIC_PC_PPS,System,System context,,59599,0.0,92.08,15.05,72.0,120.0
+EDU_EXP_TOT,System,System context,,59599,0.0,10.93,1.75,8.0,14.4
+BROADBAND_100MBPS,System,System context,,59599,0.0,88.17,9.5,60.7,98.7
+ICT_SPECIALISTS,System,System context,,59599,0.0,5.21,1.38,2.5,8.6

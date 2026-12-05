@@ -15,8 +15,6 @@ AIUSESCH,Student,AI use for school work,predictor
 ENPROBS,Student,Dispositions,predictor
 GOALSET,Student,Dispositions,predictor
 SELFREG,Student,Dispositions,predictor
-EFFORT1,Student,Test effort,predictor
-SCH_MEAN_ESCS,School,School socio-economic composition,predictor
 SC001Q01TA,School,School context,predictor
 SCHSIZE_Q,School,School context,predictor
 STRATIO_Q,School,School context,predictor

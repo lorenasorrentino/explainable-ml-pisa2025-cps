@@ -20,8 +20,6 @@ AIUSESCH,Student,AI use for school work
 ENPROBS,Student,Dispositions
 GOALSET,Student,Dispositions
 SELFREG,Student,Dispositions
-EFFORT1,Student,Test effort
-SCH_MEAN_ESCS,School,School socio-economic composition
 SC001Q01TA,School,School context
 SCHSIZE_Q,School,School context
 STRATIO_Q,School,School context

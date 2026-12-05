@@ -1,4 +1,4 @@
 Step,Students
 Target sample: EU-26 LDW takers (notebook 01),63344
 Excluding Luxembourg and Malta (school IDs suppressed),60215
-Excluding students with more than 50% of predictors missing,59510
+Excluding students with more than 60% of predictors missing,59599
