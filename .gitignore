@@ -230,3 +230,6 @@ data/processed/
 
 # VS Code settings
 .vscode/
+
+# Rhistory
+.Rhistory
