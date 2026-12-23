@@ -2,22 +2,21 @@
 
 MSc thesis, Business Analytics, Católica Lisbon School of Business and Economics.
 **Thesis:** *Predicting Computational Problem-Solving: An Explainable Machine Learning Analysis of PISA 2025 in the EU*
-(Lorena Sorrentino, 2026).
+(Lorena Sorrentino, 4 January 2027).
 
 Which student-, school- and system-level characteristics predict computational problem-solving (CPS) performance
 of 15-year-olds in 24 EU countries? The analysis uses the PISA 2025 "Learning in the Digital World" (LDW) assessment,
-compares OLS, random forest, XGBoost and GPBoost on unseen schools, and explains the best model with SHAP values.
-OLS in the notebooks corresponds to multiple linear regression (MLR) in the thesis.
+compares OLS, random forest and XGBoost on unseen schools, describes the variance by level with a multilevel model and GPBoost, and explains the best model with SHAP values.
 
 ## Data
 - **PISA 2025 public-use files** (SPSS format), freely available from the OECD:
   https://www.oecd.org/en/data/datasets/pisa-2025-database.html
-  They are **not** included here. Place the following files in `data/raw/` as specified in `config.py`:
-  - `CY09_MS_STU_PUF.sav` (student file)
-  - `CY09_MS_SCH_PUF.sav` (school file)
-  - `CY09_MS_LDW_20260806.sav` (LDW item file)
+  They are **not** included here. Place them in `data/raw/` with the following structure (as specified in `config.py`):
+  - `data/raw/CY09_MS_STU_PUF/CY09_MS_STU_PUF.sav` (student file)
+  - `data/raw/CY09_MS_SCH_PUF/CY09_MS_SCH_PUF.sav` (school file)
+  - `data/raw/CY09_MS_LDW_PUF/CY09_MS_LDW_20260806.sav` (LDW item file)
 - **Eurostat** system-level indicators (source: Eurostat; datasets `prc_ppp_ind_1`, `gov_10a_exp`, `isoc_cbs`,
-  `isoc_sks_itspt`): the downloaded files are included in `data/external/` (source links in notebook 03b).
+  `isoc_sks_itspt` plus `nama_10_pc` and `tepsr_sp410`, which were checked and excluded in notebook 03b): the downloaded files are included in `data/external/` (source links in notebook 03b).
   Eurostat revises its data; the included files are the version used in the thesis.
 
 ## Notebooks (run in this order)
@@ -30,7 +29,7 @@ OLS in the notebooks corresponds to multiple linear regression (MLR) in the thes
 | `04_BuildAnalysisDataset` | EU-24 analysis sample (Luxembourg and Malta excluded: school IDs suppressed), recoding, missing-value flags, weights, train/test split |
 | `05_EDA` | Descriptive statistics |
 | `06_LinearModels` | Variance decomposition, OLS baseline, progressive blocks, multilevel model |
-| `07_TreeModels` | Tuning, final fits and test evaluation of random forest, XGBoost and GPBoost; predictive power per level |
+| `07_TreeModels` | Tuning and final fits of random forest, XGBoost and GPBoost; test evaluation of random forest and XGBoost; GPBoost variance by level; predictive power per level |
 | `08_SHAP` | SHAP values of XGBoost: importance per predictor, level and group; direction; missing values |
 | `09_Robustness` | Robustness checks: country dummies vs. system indicators, GPBoost vs. XGBoost, student vs. senate weights, weighted vs. unweighted OLS |
 
